@@ -39,3 +39,23 @@ The interfaces should match the em0 and em1 interfaces on the firewall VM. Shown
 Select no for VLAN configuration
 
 em0 is assigned to 10.0.17.116
+
+
+After the Windows vm desktop is renamed, set the network configuration to the image below:
+
+<img width="269" height="307" alt="image" src="https://github.com/user-attachments/assets/05b8b4da-c412-4eba-b9bf-244394ae9088" />
+
+
+Navigate to 10.0.5.2 in the browser and configure the settings as follows:
+
+The following are screens where you need to change the default.
+Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN
+System Wizard: General Information
+Hostname: fw1-yourfirstname
+Domain: yourfirstname.local
+Primary DNS: 8.8.8.8
+System Wizard:  Configure WAN Interface
+RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+
+
+The workstation is now set up.
