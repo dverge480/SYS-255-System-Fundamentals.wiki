@@ -103,3 +103,16 @@ Go to where you rename you computer and under the domain field add it to the "dy
 
 
 **Restart wks-01 right after
+
+
+### Terminology and About DNS and Active Directory
+
+Active Directory
+- Centralized authentication, meaning it manages logins for users.
+- Allows for single sign-on
+- Tree: A hierarchy of one or more domains within a forest.
+- Forest: A forest is the entire Active Directory environment that contains all domains, users, computers, and resources, and acts as the top-level security boundary in AD.
+
+DNS
+- Resolves human readable names (hostnames) to IP addresses,
+- Related to Active Directory heavily because DNS allows servers to find domain controllers and other services.
