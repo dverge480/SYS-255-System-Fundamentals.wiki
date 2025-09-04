@@ -53,5 +53,14 @@ Find and invoke DNS Manager from the Server Manager/DNS/AD01 context menu
 <img width="318" height="236" alt="{E56AF56D-1722-4C32-A71A-A98A528EAE4A}" src="https://github.com/user-attachments/assets/53260f9f-625e-4377-9e85-0d7d1fbda5d3" />
 
 
+You should have an entry for ad01.yourname.  This allows you to ping ad01 by hostname and/or domain name.  We are going to add an entry for fw01
+
+From the DNS Manager, select New Host (A or AAAA name):
 
 
+<img width="329" height="360" alt="{EDB4C181-3231-4700-BD86-D5BCA926CC34}" src="https://github.com/user-attachments/assets/8a520314-5298-43da-b589-c106331b7947" />
+
+
+Add a reverse primary lookup for all IP addresses in the 10.0.5.0/24 Network by selecting the New Zone options from the right-click context menu as shown below.  Use the defaults, and add a Network ID for 10.0.5.
+
+*Click through all the options and leave as default. 
