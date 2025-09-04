@@ -63,4 +63,43 @@ From the DNS Manager, select New Host (A or AAAA name):
 
 Add a reverse primary lookup for all IP addresses in the 10.0.5.0/24 Network by selecting the New Zone options from the right-click context menu as shown below.  Use the defaults, and add a Network ID for 10.0.5.
 
-*Click through all the options and leave as default. 
+*Click through all the options and leave as default. Click both the ad and fw vm accounts and uncheck the PTR boxes, apply, then re-check, apply.
+
+<img width="611" height="427" alt="{D89BE445-3EA5-4317-882A-D26ADE923FB0}" src="https://github.com/user-attachments/assets/628396bd-d283-497d-b313-e180e0c8446e" />
+
+This is what the Reverse Lookup Zone should look like after. (^)
+
+
+### AD DS Config
+
+Now navigate to the AD DS tab and add a new user:
+
+<img width="836" height="593" alt="{CCBEA82B-5D26-496E-99DA-1A327380CFDB}" src="https://github.com/user-attachments/assets/e28911cb-a987-4761-a93f-241055d57041" />
+
+
+Set a password and uncheck the option to change password at next login.
+
+*Repeat this process and make a standard account with the same name without admin privledges (don't add to Domain Admins group).
+
+
+<img width="707" height="434" alt="{31C21844-3E90-4100-842C-E3A58CE4922F}" src="https://github.com/user-attachments/assets/67755196-c7f6-45e5-b884-cd446c222ed7" />
+
+
+### Preparing wks01 to join yourname.local
+
+Set wks01's DNS to 10.0.5.5 (ad01's address), since our DNS has those 2 new A and PTR records created earlier.
+
+ping fw01-dylan.dylan.local
+ping dylan.local
+
+Both pings should be successful.
+
+### Joining WKS01 to your new domain
+
+Go to where you rename you computer and under the domain field add it to the "dylan" domain.
+
+
+<img width="839" height="586" alt="{52052538-7BAB-4BC4-BED4-E97B6D728108}" src="https://github.com/user-attachments/assets/03eacbca-9ae8-4634-84ff-a7bd3e08bccc" />
+
+
+**Restart wks-01 right after
