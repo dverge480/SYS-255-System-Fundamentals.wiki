@@ -35,6 +35,11 @@ For 10.0.5.3 is the IP. Remember to add the /24 netmask.
 After entering the other information this is what it should look like.
 
 
+When hitting "OK" I ran into this error:
+<img width="310" height="257" alt="image" src="https://github.com/user-attachments/assets/e8bdc02c-9c00-4aef-9887-d8921c064340" />
+
+
+
 ### System Setup
 
 I will start other configurations by adding my new user to the wheel group.
