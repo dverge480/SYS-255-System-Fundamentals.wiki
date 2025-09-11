@@ -9,6 +9,8 @@
 
 This table shows the network and system configuration values and inputs. The search domain is dylan.local and the hostname will be dhcp01-dylan.
 
+
+### Network Setup
 Using the command "ip addr show" I found that there is no IP address yet assigned. I will use the nmtui app to configure and setup IP services.
 - "nmtui" in command line and the following screen should come up
 
@@ -31,3 +33,13 @@ For 10.0.5.3 is the IP. Remember to add the /24 netmask.
 <img width="688" height="574" alt="image" src="https://github.com/user-attachments/assets/542b1b67-6b1c-47c4-9d55-dccf83b6feb5" />
 
 After entering the other information this is what it should look like.
+
+
+### System Setup
+
+I will start other configurations by adding my new user to the wheel group.
+
+<img width="582" height="266" alt="image" src="https://github.com/user-attachments/assets/b661c2cd-d7c7-4b62-9d89-3e2ecc3f4325" />
+
+
+Use the commands in the screenshot to add a user to wheel from champuser.
