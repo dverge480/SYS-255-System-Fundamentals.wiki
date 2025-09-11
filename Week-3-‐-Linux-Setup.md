@@ -43,6 +43,17 @@ When hitting "OK" I ran into this error:
 This happened because I ran nmtui without giving it privledges as "sudo nmtui"
 
 
+### Hostname Setup
+
+
+From the same place we ended off above, navigate to the start menu for nmtui again:
+
+<img width="331" height="302" alt="image" src="https://github.com/user-attachments/assets/219373bf-079a-4375-a82d-7f40c634b7b8" />
+
+Set the hostname to dhcp01-dylan
+
+
+
 ### System Setup
 
 I will start other configurations by adding my new user to the wheel group.
@@ -51,3 +62,4 @@ I will start other configurations by adding my new user to the wheel group.
 
 
 Use the commands in the screenshot to add a user to wheel from champuser.
+
