@@ -63,3 +63,13 @@ I will start other configurations by adding my new user to the wheel group.
 
 Use the commands in the screenshot to add a user to wheel from champuser.
 
+### DNS/AD
+
+Set up this machine on the DNS server in Active Directory following the "DNS Config" section steps here: https://github.com/dverge480/SYS-255-System-Fundamentals/wiki/Week-2-%E2%80%90-ADDS
+
+
+
+### 3 New Commands
+bat - cat but with syntax highlighting
+history -c - clears the bash history
+exa - a modern replacement that serves the same function as ls
