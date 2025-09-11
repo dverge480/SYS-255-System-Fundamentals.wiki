@@ -9,4 +9,25 @@
 
 This table shows the network and system configuration values and inputs. The search domain is dylan.local and the hostname will be dhcp01-dylan.
 
-Using the command "ip addr show" I found that there is no IP address yet assigned.
+Using the command "ip addr show" I found that there is no IP address yet assigned. I will use the nmtui app to configure and setup IP services.
+- "nmtui" in command line and the following screen should come up
+
+
+<img width="546" height="441" alt="image" src="https://github.com/user-attachments/assets/b4c0bb59-4dd4-495f-97fb-c99e733cdb8f" />
+
+
+Follow these steps:
+- edit connection
+- dns192
+- use tab to navigate around and change the IPv4 Configuration field to manual
+
+Add an IP at the following screen
+
+<img width="782" height="452" alt="image" src="https://github.com/user-attachments/assets/c0aa81f9-3bb2-42e6-bfa2-9d6cbdccc633" />
+
+
+For 10.0.5.3 is the IP. Remember to add the /24 netmask.
+
+<img width="688" height="574" alt="image" src="https://github.com/user-attachments/assets/542b1b67-6b1c-47c4-9d55-dccf83b6feb5" />
+
+After entering the other information this is what it should look like.
