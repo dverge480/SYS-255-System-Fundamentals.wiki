@@ -36,8 +36,11 @@ After entering the other information this is what it should look like.
 
 
 When hitting "OK" I ran into this error:
+
 <img width="310" height="257" alt="image" src="https://github.com/user-attachments/assets/e8bdc02c-9c00-4aef-9887-d8921c064340" />
 
+
+This happened because I ran nmtui without giving it privledges as "sudo nmtui"
 
 
 ### System Setup
