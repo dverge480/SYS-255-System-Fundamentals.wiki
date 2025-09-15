@@ -97,8 +97,18 @@ In addition to the previous information, the hostname is provided, so the attack
 
 
 
-2. 
+2. Relationship of DHCP compared to DNS and a Router
+
+DHCP gives a device or piece of hardware the information it needs to join a network and get assigned a logical IP address. DNS translates that IP to a name so that it could be recognized by name on a network or as a website. A router works as the middleman and all network traffic that is directed outside of the local network to the Internet passes through the router.
 
 
+<img width="212" height="124" alt="{169D5A0F-9D31-4A86-AD0B-ADEE1DCE2E8A}" src="https://github.com/user-attachments/assets/22ba4db8-21cd-4407-95d9-fae10c91100d" />
+
+
+3. Order and Purpose of DHCP Packets
+
+First, the DHCP Discover packet is released, which is the client saying that it needs an IP by broadcasting that to the entire network. It contains the client's MAC address and transaction ID, which is a random, 32-bit number chosen by the DHCP client to match requests and responses within a specific DHCP exchange. Second, The DHCP Offer packet is a response packet from the DHCP server that offers an IP with other information. Third, the DHCP Request packet is sent to say yes to the offer. Fourth, the DHCP ACK packet acknowledges the offer acceptation and confirms the lease.
+
+<img width="530" height="67" alt="{D0CB1EDC-3C14-4789-8118-20BB03E579C4}" src="https://github.com/user-attachments/assets/502215ac-cd03-498f-9da0-671cf65c2a34" />
 
 
