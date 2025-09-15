@@ -1,0 +1,4 @@
+- Install
+- Config
+- Firewall (Allow communications)
+- Restart Services
