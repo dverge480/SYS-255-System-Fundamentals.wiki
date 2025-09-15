@@ -78,10 +78,26 @@ This setup is now complete. To view logs follow the command in the following scr
 
 
 
+### 3 Items Related to DHCP
+
+
+1. Information about a host in DHCP Discover packets
+
+Information about the host requesting an IP address is easily available in the DHCP Discover packet. I chose to investigate this due to the possibility of a man in the middle scenario where someone could map out the hosts on a network using DHCP Discover packets. Other packets contain info as well, but for the scope to remain specific, I am looking at DHCP Discover packets.
+
+
+<img width="381" height="61" alt="{FF45C8A2-71ED-4DBC-87AD-7AF72BDF9D32}" src="https://github.com/user-attachments/assets/0c4221c1-0048-4c2a-85e1-fc51a5c74bbf" />
+
+
+Under the DHCP header in Wireshark, I can see the network adapter/method and the host MAC address, which is sensitive information. This information can tell a packet sniffer (man in the middle) information about the host. Now an attacker could spoof the MAC address.
+
+<img width="388" height="88" alt="{94ACB591-297B-4A4B-9692-413FBAB95B09}" src="https://github.com/user-attachments/assets/3f3b4c05-a91e-43ad-a623-8b1b3366eb38" />
+
+In addition to the previous information, the hostname is provided, so the attacker could figure out where they are on a network or what they are. Judging by the hostname, the attacker would know their IP address and that they are a workstation.
 
 
 
-
+2. 
 
 
 
