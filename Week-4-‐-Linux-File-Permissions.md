@@ -63,3 +63,6 @@ chown Charlie /marketing/newproducts.txt
 Repeat this but for the Management group and files. After this, the assignment is complete, and permissions have been properly assigned.
 
 
+Verification:
+
+<img width="422" height="137" alt="image" src="https://github.com/user-attachments/assets/a9cc54b5-09c9-4388-8e67-b19a28bae15e" />
