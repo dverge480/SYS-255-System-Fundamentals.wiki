@@ -34,6 +34,19 @@ chown :Marketing /marketing
 chown :Management /management
 
 
+
+#### Assinging Permissions via Numerical Values
+
+7 = rwx
+
+6 = rw-
+
+5 = r-x
+
+4 = r--
+
+0 = ---
+
 chmod 770 /marketing
 
 chmod 770 /management
