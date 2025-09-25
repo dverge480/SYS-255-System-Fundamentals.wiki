@@ -95,13 +95,16 @@ The Security Filter on this policy should be applied to Domain Computers (not Au
 
 ### Assessment Preparation
 
-Network Structure: 
+Network Structure: https://github.com/dverge480/SYS-255-System-Fundamentals/wiki/Week-1-Notes
 
-Firewall Information
+#### Firewall Information
 
+Network Adapter:
+Network:
 Hostname:
 IP:
 Default Gateway:
+DNS:
 
 
 
