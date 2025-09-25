@@ -96,15 +96,28 @@ The Security Filter on this policy should be applied to Domain Computers (not Au
 ### Assessment Preparation
 
 Network Structure: https://github.com/dverge480/SYS-255-System-Fundamentals/wiki/Week-1-Notes
-
+10.0.17.X is used for the WAN, do not confuse this with the IPs assigned to the SEC-260 VMS
 #### Firewall Information
 
-Network Adapter:
-Network:
-Hostname:
-IP:
-Default Gateway:
-DNS:
+NET0:
+
+<img width="603" height="181" alt="{331793E5-746D-4579-98E7-9D2A669CE4F2}" src="https://github.com/user-attachments/assets/ced6aea4-6c25-46e3-92db-f9d4e7da168d" />
+
+
+NET1:
+
+<img width="606" height="180" alt="{0C0ACB67-ABDA-40A8-962D-4AC08B2065F7}" src="https://github.com/user-attachments/assets/3652e7b5-8ec6-4098-98c0-582f70acf7a8" />
+
+
+
+
+
+<img width="1494" height="58" alt="{21211820-D0CB-4785-AE47-9BC76C944C03}" src="https://github.com/user-attachments/assets/32e79723-f3d8-4630-97f9-487b200714f8" />
+
+
+
+
+<img width="1136" height="631" alt="{6068A379-7340-47F8-9F2A-DF2A7B6D4A36}" src="https://github.com/user-attachments/assets/47446cd3-2a44-4e8a-961b-6652a76a59a4" />
 
 
 
