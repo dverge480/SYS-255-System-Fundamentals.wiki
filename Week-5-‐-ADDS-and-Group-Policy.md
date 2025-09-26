@@ -128,6 +128,28 @@ NET1:
 #### DNS/AD Information
 
 
+DNS Tree:
+
+<img width="146" height="344" alt="image" src="https://github.com/user-attachments/assets/91d6cabb-c840-4e43-8a50-66beb69417b3" />
+
+
+
+
+<img width="793" height="345" alt="image" src="https://github.com/user-attachments/assets/03be0b80-b96d-4648-954e-70984853aaee" />
+
+
+
+
+<img width="838" height="631" alt="image" src="https://github.com/user-attachments/assets/022f064c-ce49-4271-9ca0-423cb63fafcb" />
+
+
+<img width="731" height="209" alt="image" src="https://github.com/user-attachments/assets/a46f62f4-0a18-4d21-9966-f17850e83fe8" />
+
+
+
+<img width="577" height="638" alt="image" src="https://github.com/user-attachments/assets/04910a5c-3086-4131-9c6d-2d95e73dda84" />
+
+
 
 
 
