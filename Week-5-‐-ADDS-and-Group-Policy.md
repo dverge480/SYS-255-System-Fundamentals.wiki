@@ -120,9 +120,12 @@ NET1:
 <img width="1136" height="631" alt="{6068A379-7340-47F8-9F2A-DF2A7B6D4A36}" src="https://github.com/user-attachments/assets/47446cd3-2a44-4e8a-961b-6652a76a59a4" />
 
 
+#### Workstation Information
+
+<img width="795" height="410" alt="image" src="https://github.com/user-attachments/assets/245af300-c35e-487d-bf83-8af89beac7d6" />
 
 
-
+#### DNS/AD Information
 
 
 
