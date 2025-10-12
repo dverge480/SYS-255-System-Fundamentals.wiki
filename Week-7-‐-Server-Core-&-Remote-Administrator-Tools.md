@@ -19,7 +19,32 @@ Choose option 8 to change the Network settings to IP 10.0.5.8
 
 - At this screen, Select 1, type S for static IP, and the  configure accordingly.
 
+- Join the File Server to the domain following the config menu, and then on AD do the following.
 
 
+<img width="440" height="398" alt="image" src="https://github.com/user-attachments/assets/c7f2c382-7d9d-4ae3-b8e6-3774e2231f35" />
+Install with these options on FS-01
+
+Then add FS01 to all servers:
+
+<img width="383" height="208" alt="image" src="https://github.com/user-attachments/assets/3c00d9df-4582-405c-b4c6-567c5c828fda" />
+
+Name (CN): fs
+
+Open "Active Directory Users and Computers" in the tools section of the server manager
+Click on dylan.local, organizational unit (SYS255 or SYS-255)
+Click on SYS255 > right click > new > organizational unit (create one for Groups, Accounts, and Computers)
+
+Create a new Global security group (Sales-Users) in the Groups OU. 
+Create two users (Bob and Alice) as standard domain users, in the new SYS255\Users OU
+Add Alice to the Sales-Users group
+
+
+On FS-01 add these features:
+
+<img width="449" height="398" alt="image" src="https://github.com/user-attachments/assets/f05f7a83-166a-424a-a600-85d4d9b5ffc9" />
+
+
+On FS-01 run: netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes
 
 
