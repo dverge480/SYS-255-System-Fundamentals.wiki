@@ -48,3 +48,5 @@ On FS-01 add these features:
 On FS-01 run: netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes
 
 
+Create a New Share Under the File Sharing options 
+<img width="1623" height="938" alt="image" src="https://github.com/user-attachments/assets/934e99f7-9479-41d2-9d29-07575ad8e2a1" />
