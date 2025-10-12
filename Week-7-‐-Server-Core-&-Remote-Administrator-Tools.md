@@ -62,7 +62,7 @@ For Customized Permissions, assign the Sales-Users Group created earlier with Fu
 This is what it should look like (above).
 
 
-
+### Creating a Mapped Drive
 
 
 
