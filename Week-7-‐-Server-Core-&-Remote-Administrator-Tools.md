@@ -103,3 +103,9 @@ Run gpupdate /force on the AD server and the workstation.
 <img width="1625" height="929" alt="image" src="https://github.com/user-attachments/assets/1874eb91-6648-4036-a382-29dada4ac8a2" />
 
 This shows the successfully permitted mapped drive.
+
+gpresult /r on Alice user:
+
+
+<img width="1476" height="874" alt="image" src="https://github.com/user-attachments/assets/b9b6c8d3-8b8b-437d-9576-bda1c3fb5453" />
+
