@@ -83,6 +83,18 @@ Create it with these settings:
 <img width="1497" height="884" alt="image" src="https://github.com/user-attachments/assets/f3a0693b-507e-466a-9a23-7703a1d319ec" />
 
 
+Under properties:
+Common
+
+<img width="684" height="575" alt="image" src="https://github.com/user-attachments/assets/3624c0ed-809e-4ce5-8bc2-521e94cd3cf1" />
+
+
+
+Item Targeting:
+
+<img width="991" height="662" alt="image" src="https://github.com/user-attachments/assets/5a639c45-672e-4cad-9796-29aa638a4cc6" />
+
+
 
 
 
