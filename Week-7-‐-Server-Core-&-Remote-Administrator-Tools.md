@@ -73,5 +73,10 @@ Right click the policy and edit
 
 <img width="1207" height="682" alt="image" src="https://github.com/user-attachments/assets/1741fb53-587c-48a9-9bc6-45b91269b567" />
 
+Now create a new mapped drive here following this path:
+
+<img width="1494" height="905" alt="image" src="https://github.com/user-attachments/assets/1b423492-ebfa-4661-a5c6-e9900038aa35" />
+
+
 
 
