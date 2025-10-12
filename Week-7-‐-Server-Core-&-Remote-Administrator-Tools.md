@@ -50,3 +50,19 @@ On FS-01 run: netsh advfirewall firewall set rule group=”Remote File Server Re
 
 Create a New Share Under the File Sharing options 
 <img width="1623" height="938" alt="image" src="https://github.com/user-attachments/assets/934e99f7-9479-41d2-9d29-07575ad8e2a1" />
+
+Use default options and the SMB-Quick options
+
+
+For Customized Permissions, assign the Sales-Users Group created earlier with Full Control Custom Permissions to the share.  Remove "Everyone access to the Share".
+
+
+<img width="1293" height="826" alt="image" src="https://github.com/user-attachments/assets/c22df58e-f9e3-4043-b311-1e6da5ce45ed" />
+
+This is what it should look like (above).
+
+
+
+
+
+
