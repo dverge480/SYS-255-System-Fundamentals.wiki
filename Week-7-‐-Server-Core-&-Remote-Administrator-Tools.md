@@ -97,4 +97,9 @@ Item Targeting:
 
 
 
+Run gpupdate /force on the AD server and the workstation.
 
+
+<img width="1625" height="929" alt="image" src="https://github.com/user-attachments/assets/1874eb91-6648-4036-a382-29dada4ac8a2" />
+
+This shows the successfully permitted mapped drive.
