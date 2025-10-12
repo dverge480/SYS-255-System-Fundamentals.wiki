@@ -64,5 +64,14 @@ This is what it should look like (above).
 
 ### Creating a Mapped Drive
 
+<img width="1316" height="876" alt="image" src="https://github.com/user-attachments/assets/2a04ffb7-97ce-47a2-b20b-16f12d3d9612" />
+
+
+Group Policy Management -> Create a GPO and link it here
+
+Right click the policy and edit 
+
+<img width="1207" height="682" alt="image" src="https://github.com/user-attachments/assets/1741fb53-587c-48a9-9bc6-45b91269b567" />
+
 
 
