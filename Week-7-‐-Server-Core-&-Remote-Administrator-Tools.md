@@ -78,5 +78,11 @@ Now create a new mapped drive here following this path:
 <img width="1494" height="905" alt="image" src="https://github.com/user-attachments/assets/1b423492-ebfa-4661-a5c6-e9900038aa35" />
 
 
+Create it with these settings:
+
+<img width="1497" height="884" alt="image" src="https://github.com/user-attachments/assets/f3a0693b-507e-466a-9a23-7703a1d319ec" />
+
+
+
 
 
