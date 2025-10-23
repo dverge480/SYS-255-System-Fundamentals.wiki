@@ -37,6 +37,7 @@ sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
 <img width="504" height="210" alt="image" src="https://github.com/user-attachments/assets/67f90179-debf-4320-895d-01f331b4b13e" />
 
 
+host ad02.dylan.local
 realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
 realm list
 
