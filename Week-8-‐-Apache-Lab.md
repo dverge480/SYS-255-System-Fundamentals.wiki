@@ -16,4 +16,4 @@ Restart services if needed and search "web01-dylan/"
 <img width="1313" height="637" alt="image" src="https://github.com/user-attachments/assets/7ef7bd6f-7af7-4a9b-9a13-5e2b16dd387a" />
 
 
-
+Remove the welcome.conf file referenced in the message, and add a new file to /var/www/html/ called index.html.
