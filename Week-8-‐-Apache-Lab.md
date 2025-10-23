@@ -21,4 +21,6 @@ Remove the welcome.conf file referenced in the message, and add a new file to /v
 sudo rm -f /etc/httpd/conf.d/welcome.conf
 sudo nano /var/www/html/index.html
 
+<img width="446" height="146" alt="image" src="https://github.com/user-attachments/assets/6834e16d-e994-4dd3-85e1-0366ac906009" />
 
+Now install php, and work on a script for the page to welcome you in a php way.
