@@ -5,3 +5,15 @@ To start the lab, change the hostname and add the "dylan" user to the wheel grou
 After that, use getent (instead of nslookup) and ping commands to verify connectivity.
 
 <img width="492" height="41" alt="image" src="https://github.com/user-attachments/assets/b5a33956-0089-4a58-aa9b-885617aa1be9" />
+
+Add the firewall rules
+
+<img width="443" height="229" alt="image" src="https://github.com/user-attachments/assets/7afc0629-9638-48bd-b38d-80ee2e8734e2" />
+
+
+Restart services if needed and search "web01-dylan/"
+
+<img width="1313" height="637" alt="image" src="https://github.com/user-attachments/assets/7ef7bd6f-7af7-4a9b-9a13-5e2b16dd387a" />
+
+
+
