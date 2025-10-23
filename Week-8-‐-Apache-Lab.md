@@ -24,3 +24,5 @@ sudo nano /var/www/html/index.html
 <img width="446" height="146" alt="image" src="https://github.com/user-attachments/assets/6834e16d-e994-4dd3-85e1-0366ac906009" />
 
 Now install php, and work on a script for the page to welcome you in a php way.
+
+<img width="242" height="112" alt="image" src="https://github.com/user-attachments/assets/94a90f50-78c0-46dc-8bf5-7bacd0509418" />
