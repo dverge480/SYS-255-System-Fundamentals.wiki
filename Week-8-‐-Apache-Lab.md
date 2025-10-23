@@ -42,4 +42,3 @@ realm list
 
 <img width="844" height="243" alt="Screenshot 2025-10-22 211317" src="https://github.com/user-attachments/assets/f5995b8c-57fe-42ba-be07-6d989de7767f" />
 
-
