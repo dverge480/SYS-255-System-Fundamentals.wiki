@@ -17,3 +17,8 @@ Restart services if needed and search "web01-dylan/"
 
 
 Remove the welcome.conf file referenced in the message, and add a new file to /var/www/html/ called index.html.
+
+sudo rm -f /etc/httpd/conf.d/welcome.conf
+sudo nano /var/www/html/index.html
+
+
